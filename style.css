@@ -1,0 +1,62 @@
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: row;
+}
+.center-col {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+}
+.gap {
+  gap: 100px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+}
+.center a {
+  text-decoration: none;
+  font-family: "Lucida Sans", "Lucida Sans Regular", "Lucida Grande",
+    "Lucida Sans Unicode", Geneva, Verdana, sans-serif;
+  font-size: small;
+  color: #0fb9b1;
+}
+.center a:hover {
+  color: black;
+}
+.profile {
+  width: 17%;
+  border-radius: 50%;
+}
+.heading {
+  color: #be2edd;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+.heading2 {
+  color: #6ab04c;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+}
+.para {
+  color: #95afc0;
+  font-family: "Metal", serif;
+  font-weight: 400;
+  font-style: normal;
+}
+.img {
+  width: 20%;
+}
+.gallery {
+  gap: 40px;
+  margin-top: 10px;
+  margin-bottom: 15px;
+  margin-left: 20px;
+  margin-right: 20px;
+}
+.text {
+  /* font-family: Verdana, Geneva, Tahoma, sans-serif; */
+  font-size: 20px;
+}
+.underline {
+  text-decoration: underline;
+}
